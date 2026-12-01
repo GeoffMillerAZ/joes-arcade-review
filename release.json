@@ -20,9 +20,15 @@
     "02-compatible-cabinet-proposal/panel-parameters.json": "67abb020a44e3a245eca6f7be303f783db833b6ace5636b1aa4a2ef33306dbb2",
     "02-compatible-cabinet-proposal/proposal-sheet-1-inch.dxf": "c96e12be85c15439f49832c624cbd24e79bf253838a6b154ed8a82fb40685310",
     "02-compatible-cabinet-proposal/proposal-sheet-2-inch.dxf": "4541f5b8473de06e7c86b524d29093b5194be8413d42e81c573416ae40209cce",
-    "README.md": "b15f3f6a20771632533fcee0722fd889fd3b7b8d991ace65a6695471c9548370",
+    "03-quality-controls-demo.zip": "cfd6df2484ec0b8bb9397de7eed8d8d365eddd04f7c12a0832910e699deee1f8",
+    "03-quality-controls-demo/README.md": "4ada7e56106308e540c9c85bb15a8168c752ed62a6ae4828aa273f5c96dfcbec",
+    "03-quality-controls-demo/SHOPPING.md": "e9f78188be7a26cb2978f353af8b104a43b5ed0ccd9a8fbe3769b373edb1e3d8",
+    "03-quality-controls-demo/controls-option-review-mm.dxf": "50e4a28d67359e1ec561a8815ad2a241cf48d83147762ab15d03360726c0d32f",
+    "03-quality-controls-demo/controls-option.json": "05f86547aa0460f6afd5ba7f8728abd7760252eac02518bb5fef956185878438",
+    "03-quality-controls-demo/index.html": "e5da5326ec77dcd1d14fdde4d32a67db1e62a4829c28012026500d7a86d3ee3d",
+    "README.md": "eeaf07b7f62d37d7f09ba4980d5bcc0e4ab999c122ea9602cc0a557a39ac9a32",
     "Taskfile.yml": "a5608e8b63cf2e7cf53ffb7846f454236cf4456f31469eeca92334b69b44204a",
-    "index.html": "376e47bd362de94ce6abbc18c85a9080d261991479e49832eb24ed6e5fd99d19",
-    "scripts/public_site.py": "55f9eaf4a7f097cf5413f819b88fa25069a011d18f5ae088b6fec71b4195040d"
+    "index.html": "4ba70721b64bb8b3e190d1643e30f07f6975bffe5520830c7a969dbec7c12853",
+    "scripts/public_site.py": "6363be8086a61802e47c8c7d5908fef25eaafd75dbf29dae954ace406ab04379"
   }
 }

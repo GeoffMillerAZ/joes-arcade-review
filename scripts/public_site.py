@@ -10,6 +10,8 @@ from html.parser import HTMLParser
 
 REPO = 'GeoffMillerAZ/joes-arcade-review'
 BUNDLES = {
+    '03-quality-controls-demo': {'index.html', 'controls-option.json',
+        'controls-option-review-mm.dxf', 'README.md', 'SHOPPING.md'},
     '01-joes-control-panel': {'index.html', 'panel-review-drawings.pdf',
         'panel-pdf-reconstruction.step', 'panel-pdf-reconstruction-inch.dxf',
         'panel-source-parameters.json', 'README.md', 'CAM-review.md'},

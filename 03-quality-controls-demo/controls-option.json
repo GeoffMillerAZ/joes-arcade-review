@@ -1,0 +1,103 @@
+{
+  "status": "UNAPPROVED - optional review only",
+  "units": "mm",
+  "button": {
+    "manufacturer": "Industrias Lorenzo",
+    "model": "A0211 PSL-L",
+    "quantity": 24,
+    "body_diameter": 28,
+    "flange_diameter": 33.5,
+    "button_diameter": 22.4,
+    "projection_above_panel": 7.8,
+    "thread_end_from_panel_face": 35.7,
+    "overall_length": 70,
+    "panel_min": 1,
+    "panel_max": 25,
+    "drawing": "https://arcades-retroal.com/wp-content/documentos/boton-concavo-A0211_PSL-L.pdf",
+    "product": "https://www.industrias-lorenzo.com/es/pulsadores-sin-luz/79-psl-l-c.html"
+  },
+  "joystick": {
+    "manufacturer": "Industrias Lorenzo",
+    "model": "A03442 P/E2",
+    "quantity": 2,
+    "plate_width": 79,
+    "plate_depth": 91,
+    "plate_thickness": 8.8,
+    "shaft_diameter": 14.5,
+    "grip_diameter": 31.7,
+    "grip_top_from_plate": 86.95,
+    "overall_length": 146.5,
+    "recommended_center_opening": 35,
+    "drawing": "https://arcades-retroal.com/wp-content/documentos/EUROJOYSTICK_A03442.pdf",
+    "product": "https://www.industrias-lorenzo.com/es/mandos/96-eurojoystick-pe2.html"
+  },
+  "shopping": {
+    "date": "2026-12-01",
+    "budget_explanation": "Illustrative base-price arithmetic: $182.30 for controls, I-PAC2 and listed wiring, plus $79 for U-Trak if needed = $261.30. Excludes tax, shipping, switch upgrades and any additional wiring or mounting. Red base variant unavailable, so this is not an orderable quote. Availability and exact quantities are unconfirmed.",
+    "rows": [
+      {
+        "qty": 8,
+        "item": "iL PSL-L concave button, red",
+        "price_usd": 2.65,
+        "url": "https://paradisearcadeshop.com/products/il-psl-l-concave-button-red",
+        "notes": "Base variant unavailable; other variant names and switches unclear. Quantity 8 unconfirmed."
+      },
+      {
+        "qty": 8,
+        "item": "iL PSL-L concave button, blue",
+        "price_usd": 2.65,
+        "url": "https://paradisearcadeshop.com/products/il-psl-l-concave-button-blue",
+        "notes": "Base available; quantity 8 and exact switch unconfirmed."
+      },
+      {
+        "qty": 8,
+        "item": "iL PSL-L concave button, black",
+        "price_usd": 2.65,
+        "url": "https://paradisearcadeshop.com/products/il-psl-l-concave-button-black-il-psl-l-k",
+        "notes": "Base listing available; quantity 8 and exact switch unconfirmed."
+      },
+      {
+        "qty": 1,
+        "item": "iL Eurojoystick, red",
+        "price_usd": 20.95,
+        "url": "https://paradisearcadeshop.com/products/il-eurojoystick-red",
+        "notes": "Available; retailer specifies Cherry switches and .187-inch terminals. Listed SKU A03442844007; seller manual links A03441, so verify delivered A03442 revision."
+      },
+      {
+        "qty": 1,
+        "item": "iL Eurojoystick, blue",
+        "price_usd": 20.95,
+        "url": "https://paradisearcadeshop.com/products/il-eurojoystick-blue",
+        "notes": "Available; retailer specifies Cherry switches and .187-inch terminals. Listed SKU A03442844007555; seller manual links A03441, so verify delivered A03442 revision."
+      },
+      {
+        "qty": 1,
+        "item": "Ultimarc I-PAC2",
+        "price_usd": 39.0,
+        "url": "https://www.ultimarc.com/control-interfaces/i-pacs/i-pac2/",
+        "notes": "USB cable included; 32 switch inputs and separate direct U-Trak header."
+      },
+      {
+        "qty": 2,
+        "item": "16-piece .187-inch signal wire set",
+        "price_usd": 9.95,
+        "url": "https://focusattack.com/16pc-22-awg-wire-with-187-quick-disconnect/",
+        "notes": "32 signal leads total. Verify length and connection to encoder."
+      },
+      {
+        "qty": 2,
+        "item": "30-connection .187-inch ground chain",
+        "price_usd": 8.95,
+        "url": "https://focusattack.com/30-connection-22-awg-187-ground-daisy-chain-wire/",
+        "notes": "32 switch grounds needed. Verify reach and encoder connection."
+      },
+      {
+        "qty": 1,
+        "item": "U-Trak trackball, non-USB",
+        "price_usd": 79.0,
+        "url": "https://www.ultimarc.com/trackballs-and-spinners/trackballs/u-trak/",
+        "notes": "Required if not already owned. Pearl variant shown; 109 shown. Direct I-PAC2 connection supported; verify connector and included leads. USB interface optional, not needed for compatible direct connection."
+      }
+    ]
+  }
+}
