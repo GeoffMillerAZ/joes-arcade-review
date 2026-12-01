@@ -13,7 +13,7 @@
     "overall_length": 70,
     "panel_min": 1,
     "panel_max": 25,
-    "drawing": "https://arcades-retroal.com/wp-content/documentos/boton-concavo-A0211_PSL-L.pdf",
+    "drawing": "https://www.industrias-lorenzo.com/en/index.php?controller=attachment&id_attachment=988",
     "product": "https://www.industrias-lorenzo.com/es/pulsadores-sin-luz/79-psl-l-c.html"
   },
   "joystick": {
@@ -28,8 +28,23 @@
     "grip_top_from_plate": 86.95,
     "overall_length": 146.5,
     "recommended_center_opening": 35,
-    "drawing": "https://arcades-retroal.com/wp-content/documentos/EUROJOYSTICK_A03442.pdf",
-    "product": "https://www.industrias-lorenzo.com/es/mandos/96-eurojoystick-pe2.html"
+    "drawing": "https://www.industrias-lorenzo.com/en/index.php?controller=attachment&id_attachment=1022",
+    "product": "https://www.industrias-lorenzo.com/es/mandos/96-eurojoystick-pe2.html",
+    "mounting_span_x": 65.6,
+    "mounting_span_y": 75.9,
+    "plate_clearance_diameter": 5.9,
+    "wood_pilot_diameter": null,
+    "pilot_depth": null,
+    "mounting_note": "Four round plate holes only; plate 79 mm along X, 91 mm along Y. Plate clearance diameter is not a plywood pilot specification."
+  },
+  "trackball_reference": {
+    "source": "CP-2P-001 rev4 Detail C",
+    "pilot_diameter_mm": 6.35,
+    "axis_offset_mm": 57.5056,
+    "depth": null,
+    "manufacturer_square_mm": 81.32,
+    "original_square_mm": 81.3308,
+    "note": "Preserve original axial centers; actual insert and housing fit remain to confirm."
   },
   "shopping": {
     "date": "2026-12-01",
@@ -99,5 +114,60 @@
         "notes": "Required if not already owned. Pearl variant shown; 109 shown. Direct I-PAC2 connection supported; verify connector and included leads. USB interface optional, not needed for compatible direct connection."
       }
     ]
+  },
+  "review_mounting_centers_mm": {
+    "joystick_plate_holes": [
+      [
+        56.099999999999994,
+        101.74999999999999
+      ],
+      [
+        56.099999999999994,
+        177.64999999999998
+      ],
+      [
+        121.69999999999999,
+        101.74999999999999
+      ],
+      [
+        121.69999999999999,
+        177.64999999999998
+      ],
+      [
+        520.285,
+        101.74999999999999
+      ],
+      [
+        520.285,
+        177.64999999999998
+      ],
+      [
+        585.8849999999999,
+        101.74999999999999
+      ],
+      [
+        585.8849999999999,
+        177.64999999999998
+      ]
+    ],
+    "trackball_source_pilots": [
+      [
+        470.25559999999996,
+        152.39999999999998
+      ],
+      [
+        355.2444,
+        152.39999999999998
+      ],
+      [
+        412.75,
+        209.90559999999996
+      ],
+      [
+        412.75,
+        94.8944
+      ]
+    ],
+    "all_wood_depths": null
   }
 }
