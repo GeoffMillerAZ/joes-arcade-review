@@ -6,15 +6,17 @@ This arcade cabinet is an automated mockup for Joe's review. We can make any mod
 
 ## Mounting and optional cutouts
 
-**Mounting holes and recesses are not included.** The CAD includes the 29 through-openings for buttons, joysticks, trackball and cup holders. Joystick and trackball mounting marks are reference diagrams only. Screw/pilot holes, threaded-insert holes, countersinks, counterbores and hardware recesses are not cut into the model.
+**Underside control mounting holes and recesses are not included.** The control panel includes the 29 through-openings for buttons, joysticks, trackball and cup holders. Its joystick and trackball mounting marks are reference diagrams only. Underside screw/pilot holes, threaded-insert holes, countersinks, counterbores and hardware recesses are not cut into the control panel.
 
 We can add suitable mounting holes, pilot holes, recesses and other cutouts before cutting. Send the exact hardware models and manufacturer drawings, drilling templates, CAD files or dimensioned sketches, or bring the parts to Geoff so we can measure them. Include the preferred location and orientation, mounting pattern, fastener size, through versus blind holes, and required or maximum safe depth. We will check clearances and confirm the revised details together before adding them to CAM.
 
+Cabinet access, ventilation, cable passages, finger pulls and service fastener clearance holes are modeled. Hardware-specific fan/guard fixings, receiver pilots and blind mounting depths still need confirmation.
+
 H1 applies to the panel. H2-H5 cover the cabinet option and requested additions.
 
-- H1 - Controls: joystick plates and inserts, trackball mounting kit and bezel choice, button and cup-holder bodies. Include underside protrusion, mounting pattern, fasteners and any recess depth.
+- H1 - Underside controls: we can predrill joystick pilot/insert holes and mounting holes or recesses for buttons or their mounting boards where the selected hardware uses them. Provide plates/templates, fasteners, body clearances and safe depths; some buttons use retaining nuts or clips instead.
 - H2 - Monitor: exact screen and bracket models, VESA or other fixing pattern, screw size and permitted engagement, body and connector dimensions, weight and desired screen position.
-- H3 - Cabinet fittings: preferred screws, inserts or brackets, removable-deck keepers, rear-access screws or optional hinges/latches. Supply their drilling templates and intended positions.
+- H3 - Cabinet fittings: confirm the modeled service-door clearance holes against actual screws, washers and threaded receivers. Provide templates for receiver pilots, other brackets, deck keepers, or optional hinges/latches.
 - H4 - Extra openings: speaker/grille and fan/filter sizes, power or USB panels, cable grommets, and electronics mounting boards. Supply templates, clearances and preferred locations.
 - H5 - Base and restraint: feet, levelers or casters, their mounting plates/patterns and fasteners, plus the proposed anti-tip attachment. Confirm the resulting cabinet height and support arrangement.
 

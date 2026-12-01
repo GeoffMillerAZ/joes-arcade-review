@@ -52,6 +52,38 @@
       17.5
     ]
   },
+  "services": {
+    "plinth_height": 5.5,
+    "lower_stop_z": 5,
+    "rear_bores": {
+      "PN": [
+        ["EXT", "Fixed external cable entry", 16.25, 2.75, 2],
+        ["F1", "Left service fixing clearance", 1.9375, 5.625, 0.1875],
+        ["F2", "Right service fixing clearance", 30.5625, 5.625, 0.1875]
+      ],
+      "BL": [
+        ["IN1", "Low intake opening", 8.25, 10, 4],
+        ["IN2", "Low intake opening", 24.25, 10, 4],
+        ["PULL", "Finger pull", 16.25, 22.15625, 1.25],
+        ["F1", "Lower left service fixing clearance", 1.9375, 6.875, 0.1875],
+        ["F2", "Lower right service fixing clearance", 30.5625, 6.875, 0.1875],
+        ["F3", "Upper left service fixing clearance", 1.9375, 37.25, 0.1875],
+        ["F4", "Upper right service fixing clearance", 30.5625, 37.25, 0.1875]
+      ],
+      "BU": [
+        ["EX1", "High exhaust opening", 8.25, 53.75, 4],
+        ["EX2", "High exhaust opening", 24.25, 53.75, 4],
+        ["PULL", "Finger pull", 16.25, 50.34375, 1.25],
+        ["F1", "Lower left service fixing clearance", 1.9375, 38.75, 0.1875],
+        ["F2", "Lower right service fixing clearance", 30.5625, 38.75, 0.1875],
+        ["F3", "Upper left service fixing clearance", 1.9375, 62.125, 0.1875],
+        ["F4", "Upper right service fixing clearance", 30.5625, 62.125, 0.1875]
+      ]
+    },
+    "rest_shelf_bores": [
+      ["INT", "Internal wiring passage", 1.75, 22.25, 1]
+    ]
+  },
   "nest": {
     "panelOnly": [
       [
@@ -165,7 +197,7 @@
         ],
         [
           "ML",
-          37.875,
+          38.0625,
           64.25,
           90
         ],
@@ -177,13 +209,19 @@
         ],
         [
           "JR",
-          41.125,
+          41.3125,
           64.25,
           0
         ],
         [
           "SM",
-          44.75,
+          44.9375,
+          64.25,
+          90
+        ],
+        [
+          "PN",
+          32.3125,
           64.25,
           90
         ]
@@ -227,12 +265,6 @@
             31.5,
             20.5,
             6
-          ],
-          [
-            0.5,
-            63.25,
-            30.75,
-            1.125
           ]
         ]
       ]
