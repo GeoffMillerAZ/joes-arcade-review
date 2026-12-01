@@ -1,0 +1,6 @@
+version: '3'
+tasks:
+  check:
+    desc: Audit public files, privacy, ZIP consistency and release hashes locally
+    cmds:
+      - python3 scripts/public_site.py check

@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "sha256": {
+    ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "01-joes-control-panel.zip": "9bf7fe887c2e4050d9cba2ec63eae41e751ee781ed1185dbe259ce34a26f0d62",
+    "01-joes-control-panel/CAM-review.md": "6cb5b42ea5f43449efb583f676657b81c18cdbccdc8eedae4a79269325c72dd2",
+    "01-joes-control-panel/README.md": "5b286b311c3e306ab8bdb9d6095c952768f66649f58f753927e7166bb7da81fb",
+    "01-joes-control-panel/index.html": "613ea0885785d3c8da79173c8dc1ecce17a378346efe9c5de76ade9a92a11a04",
+    "01-joes-control-panel/panel-pdf-reconstruction-inch.dxf": "0f445ac1e7cc3a8811cab753f663a139f085f7e567b586aa29d3fc2db4286f06",
+    "01-joes-control-panel/panel-pdf-reconstruction.step": "d68762ca23d82f6735e7a62baa87d69eeae7bf43db6d5a50a0aed2207cbcb524",
+    "01-joes-control-panel/panel-review-drawings.pdf": "50f0ebac2cab3dfb4472cc0e2d1cb609c8000e6122963662fd00a79ee0f6e0f8",
+    "01-joes-control-panel/panel-source-parameters.json": "67abb020a44e3a245eca6f7be303f783db833b6ace5636b1aa4a2ef33306dbb2",
+    "02-compatible-cabinet-proposal.zip": "7af4d96c83bb80132f064941e85ecaad6be20a1696ff2bde3b65f7985d176a9a",
+    "02-compatible-cabinet-proposal/CAM-review.md": "6cb5b42ea5f43449efb583f676657b81c18cdbccdc8eedae4a79269325c72dd2",
+    "02-compatible-cabinet-proposal/README.md": "f9ca3a035faabe8a462af3fb8d1dddd70675b4e9c6f5422e8391240e7784beff",
+    "02-compatible-cabinet-proposal/cabinet-parameters.json": "85c5cab088d2a672b19817c3914b326b4ba45d6c040f1d3252acb647aaf38995",
+    "02-compatible-cabinet-proposal/cabinet-review-drawings.pdf": "b2d63ca2cae7f1745a1d622b78fe75da0ae5d501e5fcc0571a71d13ee0de2cc4",
+    "02-compatible-cabinet-proposal/editable-cabinet-proposal.step": "dc69164ff75eda85c346c272a521615463948d8f8acb7aa767e460703417c898",
+    "02-compatible-cabinet-proposal/index.html": "d8f9da14d99fb0eaddac22f8e79691e6ad0896eabe40e30b07b7fabc2b523bb2",
+    "02-compatible-cabinet-proposal/panel-parameters.json": "67abb020a44e3a245eca6f7be303f783db833b6ace5636b1aa4a2ef33306dbb2",
+    "02-compatible-cabinet-proposal/proposal-sheet-1-inch.dxf": "5190da0ccb395d20e8d6320182bf0465e2a29523dacdfc00b226267171941aa7",
+    "02-compatible-cabinet-proposal/proposal-sheet-2-inch.dxf": "6d59631bd069a27d519d5931e09a5cd0612cef022c7359697c0823f7524ef9b9",
+    "README.md": "b15f3f6a20771632533fcee0722fd889fd3b7b8d991ace65a6695471c9548370",
+    "Taskfile.yml": "a5608e8b63cf2e7cf53ffb7846f454236cf4456f31469eeca92334b69b44204a",
+    "index.html": "ae5228218caf87dd56173199bc9728b7f25f65d0c25fa3f6ad3a69bcd78f0bd0",
+    "scripts/public_site.py": "55f9eaf4a7f097cf5413f819b88fa25069a011d18f5ae088b6fec71b4195040d"
+  }
+}

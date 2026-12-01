@@ -1,0 +1,241 @@
+{
+  "status": "Editable proposal. Change the layout or dimensions however Joe wants.",
+  "units": "in",
+  "stock": {
+    "core": 0.75,
+    "band": 0.02,
+    "sheet": [
+      48,
+      96
+    ],
+    "margin": 0.5,
+    "cutter_gap": 0.25,
+    "band_trim_per_end": 1,
+    "band_waste_fraction": 0.15,
+    "band_buy_increment_ft": 5,
+    "spare_sheets": 1
+  },
+  "case": {
+    "side_inset": 0.125,
+    "depth": 26,
+    "height": 63.5,
+    "deck_underside_z": 37,
+    "upper_front_y": 15.5,
+    "shoulder_z": 57,
+    "ridge_y": 19,
+    "front_setback": 0.25,
+    "rear_deck_rail_y": 13.625,
+    "rear_deck_rail_height": 3,
+    "face_y": 19.25,
+    "face_base_z": 38.25,
+    "rear_door_split_z": 38,
+    "door_edge_reveal": 0.0625,
+    "door_top_bottom_reveal": 0.125,
+    "back_stop_height": 2.5,
+    "monitor_rail_y": 23.75,
+    "monitor_rail_height": 3,
+    "monitor_rail_z": [
+      46,
+      56
+    ],
+    "rest_shelf_z": 42.75,
+    "top_stop_height": 1.25,
+    "bridge_core_reveal": 0.125
+  },
+  "display": {
+    "center_z": 52.5,
+    "opening_width": 24,
+    "opening_height": 13.5,
+    "body_envelope": [
+      27.5,
+      3.25,
+      17.5
+    ]
+  },
+  "nest": {
+    "panelOnly": [
+      [
+        [
+          "CP",
+          0.5,
+          0.5,
+          90
+        ]
+      ]
+    ],
+    "combined": [
+      [
+        [
+          "SL",
+          21.5,
+          0.5,
+          0
+        ],
+        [
+          "BU",
+          0.5,
+          37.875,
+          0
+        ],
+        [
+          "FA",
+          0.5,
+          64.375,
+          90
+        ],
+        [
+          "CP",
+          0.5,
+          0.5,
+          90
+        ],
+        [
+          "DS",
+          15.25,
+          0.5,
+          90
+        ],
+        [
+          "BR",
+          37,
+          63.625,
+          90
+        ],
+        [
+          "MU",
+          40.25,
+          64.25,
+          90
+        ],
+        [
+          "HH",
+          31.375,
+          37.75,
+          90
+        ],
+        [
+          "SB",
+          43.5,
+          64.25,
+          90
+        ],
+        [
+          "ST",
+          46.25,
+          64.25,
+          90
+        ]
+      ],
+      [
+        [
+          "SR",
+          21.5,
+          0.5,
+          0
+        ],
+        [
+          "BT",
+          0.5,
+          38,
+          0
+        ],
+        [
+          "BL",
+          0.5,
+          64.625,
+          90
+        ],
+        [
+          "TP",
+          0.5,
+          0.5,
+          90
+        ],
+        [
+          "HS",
+          7.75,
+          0.5,
+          90
+        ],
+        [
+          "RS",
+          15.5,
+          0.5,
+          90
+        ],
+        [
+          "ML",
+          37.875,
+          64.25,
+          90
+        ],
+        [
+          "JL",
+          31.5,
+          37.75,
+          0
+        ],
+        [
+          "JR",
+          41.125,
+          64.25,
+          0
+        ],
+        [
+          "SM",
+          44.75,
+          64.25,
+          90
+        ]
+      ]
+    ],
+    "offcutCandidates": {
+      "panelOnly": [
+        [
+          [
+            16,
+            0.5,
+            31.5,
+            95
+          ],
+          [
+            0.5,
+            34,
+            15,
+            61.5
+          ]
+        ]
+      ],
+      "combined": [
+        [
+          [
+            0.5,
+            33.25,
+            20.5,
+            4.125
+          ],
+          [
+            0.5,
+            63,
+            20.5,
+            1.125
+          ]
+        ],
+        [
+          [
+            0.5,
+            31.5,
+            20.5,
+            6
+          ],
+          [
+            0.5,
+            63.25,
+            30.75,
+            1.125
+          ]
+        ]
+      ]
+    }
+  }
+}
